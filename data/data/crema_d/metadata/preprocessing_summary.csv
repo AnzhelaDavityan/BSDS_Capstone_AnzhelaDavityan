@@ -1,0 +1,2 @@
+base_dir,output_dir,ffmpeg_exe,ffprobe_exe,num_inventory_samples,num_processed_rows,num_ready_samples,num_failed_samples,total_frames,total_face_frames,frame_manifest_rows,chunk_manifest_rows,target_fps,audio_sample_rate,face_size,max_workers,make_preview_videos
+/Users/anzheladavityan/Desktop/crema-d-mirror,/Users/anzheladavityan/Desktop/Capstone/data/processed/crema_d,/Users/anzheladavityan/Desktop/Capstone/.venv/lib/python3.9/site-packages/imageio_ffmpeg/binaries/ffmpeg-macos-aarch64-v7.1,ffprobe,7442,7442,7442,0,481047,481047,481047,9016,25,16000,224,8,False

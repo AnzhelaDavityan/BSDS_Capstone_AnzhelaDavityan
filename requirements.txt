@@ -1,0 +1,49 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# Capstone: Audiovisual Emotion Recognition & Affect-Driven 3D Head Animation
+# Anzhela Davityan | AUA 2025
+#
+# Tested environment:
+#   Python   : 3.9.6
+#   OS       : macOS 14 / Linux (CUDA 11.8 for GPU training)
+#   Install  : pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ── Core deep learning ─────────────────────────────────────────────────────────
+torch==2.8.0
+torchaudio==2.8.0
+torchvision==0.23.0
+transformers>=4.30.0          # wav2vec2-large, ConvNeXt backbone weights
+timm>=0.9.0                   # ConvNeXt-Tiny weights used by FusionV5 visual encoder
+
+# ── Numerical / data ───────────────────────────────────────────────────────────
+numpy==2.0.2
+scipy>=1.10.0
+pandas==2.2.3
+scikit-learn>=1.3.0           # KMeans, GMM, AgglomerativeClustering, metrics
+
+# ── Visualization ──────────────────────────────────────────────────────────────
+matplotlib==3.9.4
+seaborn>=0.12.0
+
+# ── Dimensionality reduction & clustering ─────────────────────────────────────
+umap-learn>=0.5.3
+hdbscan>=0.8.33
+
+# ── Image / audio ──────────────────────────────────────────────────────────────
+Pillow==11.3.0
+librosa>=0.10.0
+
+# ── 3D rendering (FLAME animation) ────────────────────────────────────────────
+trimesh>=4.0.0
+pyrender>=0.1.45              # optional: only needed for FLAME demo rendering
+
+# ── Config & utilities ─────────────────────────────────────────────────────────
+PyYAML>=6.0
+tqdm==4.67.3
+
+# ── Web demo app (optional — only needed for ./run_pipeline.sh --app) ─────────
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+pydantic>=2.0.0
+httpx>=0.24.0

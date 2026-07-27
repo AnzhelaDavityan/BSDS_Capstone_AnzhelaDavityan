@@ -1,0 +1,2 @@
+base_dir,output_dir,num_inventory_samples,num_processed_rows,num_ready_samples,num_failed_samples,num_av_ready_samples,frame_manifest_rows,chunk_manifest_rows,target_fps,audio_sample_rate,face_size,max_workers,make_preview_videos
+/Users/anzheladavityan/Desktop/RAVDESS,/Users/anzheladavityan/Desktop/Capstone/data/processed/ravdess,2452,2452,2452,0,2452,250086,6332,25,16000,224,2,False
